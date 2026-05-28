@@ -59,6 +59,6 @@ This project showcases my ability to build practical IoT security systems from i
 
 ## Demo Video
 
-<video src="https://ik.imagekit.io/1pieobz6f/vid.mp4" controls width="900">
+<video src="[https://ik.imagekit.io/1pieobz6f/vid.mp4](https://res.cloudinary.com/du3jqy2pd/video/upload/q_auto/f_auto/v1779951898/real-hardware_aotrdf.mp4)" controls width="900">
   Your browser does not support the video tag.
 </video>
